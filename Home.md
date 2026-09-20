@@ -9,7 +9,7 @@
 turns on a small board. Stoic switched off its servers on 9 February 2021 and the game stopped
 working.
 
-This project runs a replacement server, so it can be played again. Everything here is made by volunteers and fans for players. Stoic is not involved in developing the replacement server.
+This project runs a replacement server, so it can be played again. Everything here is made by volunteers and fans. Stoic is not involved in developing the replacement server.
 
 > ### ⚠️ There is no download right now
 >
