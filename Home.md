@@ -25,7 +25,7 @@ players, for players. Stoic is not involved.
 
 ## Community
 
-- **Discord** — [the Banner Saga server](https://discord.gg/Jf3FNpV8gv). The quickest way to find
+- **Banner Saga Discord server** — [ Factions channel ](https://discord.gg/Jf3FNpV8gv). The quickest way to find
   an opponent or get help.
 - **What we are working on** — the [BSF Roadmap board](https://github.com/orgs/Banner-Saga-Factions/projects/3).
 - **Something broken, or an idea?** — [open an issue](https://github.com/Banner-Saga-Factions/BSF-Custom-Server/issues).
