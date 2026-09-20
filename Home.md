@@ -1,15 +1,14 @@
 # The Banner Saga: Factions — community server
 
-> 🤖 **Written with AI.** Drafted with Claude (Anthropic) for the community project. Nobody
-> reviews a wiki page — if something here is wrong, please
-> [open an issue](https://github.com/Banner-Saga-Factions/BSF-Custom-Server/issues) or say so on
-> [Discord](https://discord.gg/Jf3FNpV8gv).
+> 🤖 **Written with AI.** Drafted with Claude (Anthropic) for the community project. If something here is wrong say so here, on
+> [Discord](https://discord.gg/Jf3FNpV8gv) or 
+> [open an issue](https://github.com/Banner-Saga-Factions/BSF-Custom-Server/issues).
 
-**Factions** was a free multiplayer game from Stoic Studio: two players, six units each, taking
+**Factions** is a free multiplayer game from Stoic Studio: two players, six units each, taking
 turns on a small board. Stoic switched off its servers on 9 February 2021 and the game stopped
 working.
 
-This project runs a replacement server, so it can be played again. Everything here is made by volunteers and fans. Stoic is not involved in developing the replacement server.
+This project runs a replacement server, so it can be played again. Everything here is made by volunteers and fans. Stoic is not involved in developing the replacement server. We update this project's progress to the community and Stoic on [Discord Factions chat](https://discord.com/channels/286580746200678400/319914462893047810)
 
 > ### ⚠️ There is no download right now
 >
