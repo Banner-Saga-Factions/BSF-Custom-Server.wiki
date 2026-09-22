@@ -67,8 +67,8 @@ the authority on what actually goes over the wire. The recordings are a separate
 than part of the code, because of their size — see the
 [reference captures release](https://github.com/Banner-Saga-Factions/BSF-Custom-Server/releases/tag/reference-captures).
 
-**Stoic later shared the 2013-era source** of both the original Java server and the game itself.
-It is a reference rather than something to copy wholesale — but it answers questions no recording
+**Stoic later shared the [2013-era source](https://github.com/stoicstudio/tbs-factions-2013/blob/master/LICENSE.md)** of both the original Java server and the game itself.
+The shared code is a reference (as noted in the repository's LICENSE.md: "...repository, including code and examples, are for reference and research only. No commercial use is permitted." ) rather than something to copy wholesale — but it answers questions no recording
 can, because a recording shows what the server *said* and never why. Several pieces have since
 been ported from it properly rather than guessed at: the rating maths that decides how far your
 rank moves after a match, much of the renown awarded at the end of a battle, and the rules that
