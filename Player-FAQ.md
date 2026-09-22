@@ -17,8 +17,7 @@ Questions players ask. For what playing involves, see **[[Playing on the communi
 
 ### Is this official? Is Stoic involved?
 
-No. Factions is run by players who rebuilt the missing piece themselves. Stoic Studio is not
-involved in running it.
+Stoic is not involved in developing the replacement server. This project is run by players, fans and volunteers.
 
 ### Does it cost anything?
 
