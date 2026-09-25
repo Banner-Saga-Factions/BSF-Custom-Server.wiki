@@ -25,11 +25,14 @@
 
 The game is started by a small script that points it at the community server instead of Stoic's
 old one. Run by hand, that is a single line typed into PowerShell — the Windows command-line
-tool — from inside the folder holding the program:
+tool — from inside the folder holding the game:
 
 ```powershell
 & '.\The Banner Saga Factions.exe' --server https://bsf-server.duckdns.org/ --steam true --factions
 ```
+
+On Windows 11, the folder holding the game is likely:
+"C:\Program Files (x86)\Steam\steamapps\common\The Banner Saga Factions\win32"
 
 The address has to end in a slash. Without it the game joins the address and the page name
 together wrongly and never reaches the server.
