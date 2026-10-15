@@ -23,6 +23,12 @@
 
 ## Starting it
 
+Launching game if you have it on Steam? See these [steps on Discord](https://discord.com/channels/286580746200678400/319914462893047810/1553847058169864383)
+
+Launching game if you do not have it on Steam:
+
+Download a [copy of the game here](https://github.com/Banner-Saga-Factions/BSF-Client/releases).
+
 The game is started by a small script that points it at the community server instead of Stoic's
 old one. Run by hand, that is a single line typed into PowerShell — the Windows command-line
 tool — from inside the folder holding the game:
