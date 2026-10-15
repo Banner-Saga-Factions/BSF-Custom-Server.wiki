@@ -5,12 +5,6 @@
 > [open an issue](https://github.com/Banner-Saga-Factions/BSF-Custom-Server/issues) or say so on
 > [Discord](https://discord.gg/Jf3FNpV8gv).
 
-> ### ⚠️ There is no download right now
->
-> The community game files have been taken down while the build is reworked. This page explains
-> what playing involves and what it needs, but **you cannot install the game from here today**.
-> Ask on [Discord](https://discord.gg/Jf3FNpV8gv) for where things stand.
-
 > This is a community project. It is not run by Stoic Studio, and nothing here is official.
 
 ## What you will need
