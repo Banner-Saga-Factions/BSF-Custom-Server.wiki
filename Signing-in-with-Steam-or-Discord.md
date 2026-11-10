@@ -40,6 +40,14 @@ buttons:
 - **Sign in with Discord.** The game remembers this, so next time it goes straight to Discord.
 - **Quit.** Closes the game, so you can start Steam and try again.
 
+If the server couldn't check your Steam account just now, the two buttons are different:
+
+- **Try Steam again.** Tries Steam again without restarting the game. If the server still can't
+  check it, the same question comes back.
+- **Sign in with Discord.** Signs you in with Discord this time only. The game does not remember it.
+
+To quit, close the game window.
+
 The game never switches you to Discord by itself.
 
 ## Signing in with Discord, step by step
@@ -66,7 +74,7 @@ Remember that switching takes you to your *other* account, not the same one.
 | Steam isn't running, or this Steam account doesn't have Factions | Own Factions on Steam? Start Steam, then the game. If not, use Discord. |
 | The server didn't accept your Steam account | Use Discord. |
 | Steam didn't confirm your account | Restart Steam, then the game. |
-| The server couldn't check your Steam account just now | Wait a few minutes, then start the game again. |
+| The server couldn't check your Steam account just now | Wait a few seconds, then press **Try Steam again**. |
 
 Still stuck? Ask on [Discord](https://discord.gg/Jf3FNpV8gv).
 
