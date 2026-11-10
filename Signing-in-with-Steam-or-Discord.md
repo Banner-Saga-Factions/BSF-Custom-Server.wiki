@@ -13,8 +13,9 @@
 
 ## Two ways to sign in
 
-- **Steam**, if Factions is in your Steam library (you got it before it left the Steam store).
-- **Discord**, if it isn't, or if you don't use Steam at all. You need a free Discord account.
+- **Steam**, if Factions is in your Steam library (you got it before it left the Steam store in February 2021).
+- **Discord**, if you do not own Factions in your Steam library or if you don't use Steam at all.
+  You need a free Discord account.
 
 **They are two separate accounts.** Units, renown and rank on one do not carry over to the other.
 Pick one and keep using it.
@@ -24,10 +25,10 @@ Pick one and keep using it.
 | Your situation | Sign in with | Before you start the game |
 |---|---|---|
 | Factions is in my Steam library | Steam | Start Steam first |
-| It isn't, or I have no Steam | Discord | Nothing; the game opens your browser |
+| Factions is not in my Steam library or I have no Steam | Discord | Nothing; the game opens your browser |
 
-Not sure? Open Steam and look for *The Banner Saga: Factions* in your library. If it isn't there,
-Steam sign-in can't work for you, and that isn't something you did wrong. Use Discord.
+Not sure? Open Steam and look for *The Banner Saga: Factions* in your library. If it does not show
+you own Factions, Steam sign-in can't work for you, and that isn't something you did wrong. Use Discord.
 
 ## What you will see
 
@@ -53,21 +54,19 @@ If nothing opened, press **Retry** in the game to open the page again.
 
 ## Changing your mind
 
-- **From town:** open the options (the hammer icon, or press Esc) and press the **Signin: Steam** or
-  **Signin: Discord** button. The change applies from the next time you start the game.
-- **When a remembered Discord sign-in is cancelled**, the game offers **Use Steam next time**. It
-  closes the game. Start Steam, then the game.
+In town, open the options (the hammer icon, or press Esc) and press the **Signin: Steam** or
+**Signin: Discord** button. The change applies from the next time you start the game.
 
 Remember that switching takes you to your *other* account, not the same one.
 
 ## The messages, and what to do
 
-| The game says | What it means | What to do |
-|---|---|---|
-| Steam isn't running, or this Steam account doesn't have Factions. | Steam didn't start for the game. The game can't tell which of the two is the reason. | Factions in your library? Quit, start Steam, then the game. If not, sign in with Discord. |
-| The server didn't accept your Steam account. | Steam started, but the community server turned this account down. | Sign in with Discord. |
-| Steam didn't confirm your account. | Steam started but didn't confirm who you are. | Quit, restart Steam, then the game. Or sign in with Discord. |
-| The server couldn't check your Steam account just now. | A short fault between the server and Steam. It usually passes. | Quit and try again in a few minutes. If you choose Discord here, it isn't remembered. |
+| If the game says… | Do this |
+|---|---|
+| Steam isn't running, or this Steam account doesn't have Factions | Own Factions on Steam? Start Steam, then the game. If not, use Discord. |
+| The server didn't accept your Steam account | Use Discord. |
+| Steam didn't confirm your account | Restart Steam, then the game. |
+| The server couldn't check your Steam account just now | Wait a few minutes, then start the game again. |
 
 Still stuck? Ask on [Discord](https://discord.gg/Jf3FNpV8gv).
 
