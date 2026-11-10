@@ -2,6 +2,7 @@
 
 - [[Home]]
 - [[Playing on the community server]]
+- [[Signing in with Steam or Discord]]
 - [[Player FAQ]]
 
 ### History

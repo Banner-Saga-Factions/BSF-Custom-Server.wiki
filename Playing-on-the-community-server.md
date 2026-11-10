@@ -10,9 +10,10 @@
 ## What you will need
 
 - **A Windows PC.** There is no Mac or Linux version — the game was only ever built for Windows.
-- **The Steam program, installed and running.** You do *not* need to own Factions, and you can no
-  longer buy it. But the game still asks Steam who you are as it starts, so if Steam is not
-  running it stops with a "Steam was unable to initialize" message and goes no further.
+- **A way to sign in.** Today that means Steam, running, with Factions in your Steam library.
+  Without it, the game stops with a "Steam was unable to initialize" message. The next download
+  adds signing in with Discord, for players who don't have Factions on Steam. See
+  **[[Signing in with Steam or Discord]]**.
 - **The game files.** Not available at the moment — see the notice above.
 
 ## Starting it
@@ -21,7 +22,8 @@ Launching game if you have it on Steam? See these [steps on Discord](https://dis
 
 Launching game if you do not have it on Steam:
 
-Download a [copy of the game here](https://github.com/Banner-Saga-Factions/BSF-Client/releases).
+There is no download at the moment (see [[Home]]). The next community download is planned to
+let you sign in with Discord, so you won't need Factions on Steam.
 
 The game is started by a small script that points it at the community server instead of Stoic's
 old one. Run by hand, that is a single line typed into PowerShell — the Windows command-line

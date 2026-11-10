@@ -19,6 +19,7 @@ This project runs a replacement server, so it can be played again. Everything he
 ## Start here
 
 - **[[Playing on the community server]]** — what playing needs, and how launching works.
+- **[[Signing in with Steam or Discord]]** — which way to sign in, and what the messages mean.
 - **[[Player FAQ]]** — the questions new players ask most.
 
 ## Community

@@ -25,14 +25,20 @@ No. Factions was free when Stoic ran it and it is free now. Nobody takes payment
 
 ### Do I need to own the game, or buy it?
 
-No — and you cannot. The game was removed from Steam when the service closed, so for most people
-buying it is not even possible.
+You cannot buy it: the game was removed from the Steam store when the service closed.
+
+Whether you need it depends on how you sign in. **Signing in with Steam only works if Factions is
+already in your Steam library.** If it isn't, Steam sign-in fails, and that is not something you
+did wrong. Signing in with Discord, coming in the next download, needs no copy on Steam. See
+**[[Signing in with Steam or Discord]]**.
 
 ### Do I need Steam itself?
 
-Yes. You do not need to own Factions, but the **Steam program has to be installed and running**
-when you start the game. Factions still asks Steam who you are as it starts up, and if Steam is
-not there it stops with a "Steam was unable to initialize" message.
+Today, yes: the game signs in with Steam, so **Steam has to be running, with
+Factions in your library**. If not, the game stops with a "Steam was unable to initialize" message.
+
+With the next download you can sign in with Discord instead, and then you don't need Steam at all.
+Steam and Discord are separate accounts.
 
 If you *do* still have Factions installed from Steam, leave that copy alone and unpack the
 community files somewhere else — see [[Playing on the community server]].
@@ -80,8 +86,9 @@ The files are not signed by a recognised publisher, so Windows and your antiviru
 you about them. That warning is about the missing signature, not about anything found in the
 files.
 
-When you sign in, the server learns your Steam ID number and the display name Steam shows for
-you, and other players can see that name. No email address or password is involved.
+When you sign in with Steam, the server learns your Steam ID number and the display name Steam
+shows for you. With Discord, it learns your Discord user number and username. Other players can
+see that name. No email address or password is involved.
 
 It does not touch your Steam installation unless you unpack it on top of one, which is why the
 instructions tell you not to. The two do share a settings folder, so settings and cached data
