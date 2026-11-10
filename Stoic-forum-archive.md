@@ -1,7 +1,7 @@
 # Stoic forum archive
 
-> 🤖 **Written with AI.** Drafted with Claude (Anthropic) for the community project. Nobody
-> reviews a wiki page — if something here is wrong, please
+> 🤖 **Written with AI.** Drafted with Claude (Anthropic) for the community project. If
+> something here is wrong, please
 > [open an issue](https://github.com/Banner-Saga-Factions/BSF-Custom-Server/issues) or say so on
 > [Discord](https://discord.gg/Jf3FNpV8gv).
 
